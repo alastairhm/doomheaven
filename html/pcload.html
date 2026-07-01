@@ -1,0 +1,116 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<HEAD>
+   <TITLE>Loading extra WADs into Pc Doom</TITLE>
+   <META NAME="Author" CONTENT="Alastair Montgomery">
+   <META NAME="Description" CONTENT="Loading extra WADs into Pc Doom">
+   <META NAME="KeyWords" CONTENT="pc,doom,doom2,wad,wads">
+   <SCRIPT SRC="script.js"></SCRIPT>
+</HEAD>
+<BODY>
+
+<CENTER>
+  <P><!--  You will find no enlightenment in here.
+Alastair Montgomery.
+(c) Shimrod Software 1997.--> 
+  <P><img src="../images/title.jpg" width="500" height="100">
+  <HR>
+  [ <A HREF="main.htm" target="_self">Main Page</A> | <A HREF="wads.htm" target="_self">Wads 
+  Page</A> ] 
+  <HR><p></P></CENTER>
+
+<H1 ALIGN=CENTER><FONT SIZE=+2>Loading WADs into Pc Doom (DOS)</FONT></H1>
+
+<CENTER><TABLE BORDER=1 >
+<TR>
+<TD>
+<CENTER><P><B>Converting wad to Pc Doom Format</B></P></CENTER>
+</TD>
+</TR>
+
+<TR>
+<TD>Make sure you are using WAD files for your version of Doom. Doom2 wads
+for Doom2 and Doom1/Ultimate Doom wads for Doom1/Ultimate Doom.
+<P>Most wads on the internet are already in PC format already in the correct
+format so no problems there. Just unzip them into your doom directory.</P>
+
+<P>If you find Mac format wads they should work without hassle just get
+them onto your harddisk and away you go.</P>
+</TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P><B>Loading the extra wad files</B> </P></CENTER>
+</TD>
+</TR>
+
+<TR>
+<TD><B>1) Command Line</B> 
+<P>The most straight forward way to load the new wad file is from the command
+line prompt. First change into your Doom directory. For Doom1 type in the
+following, </P>
+
+<P><TT>DOOM -FILE &quot;WADNAME&quot;.WAD</TT> </P>
+
+<P>followed by return. </P>
+
+<P>For Doom2 type in the following, </P>
+
+<P><TT>DOOM2 -FILE &quot;WADNAME&quot;.WAD</TT> </P>
+
+<P>followed by return. </P>
+
+<P>For example loading a wad file called &quot;ALDM1.WAD&quot; you would
+type the following. Either, </P>
+
+<P><TT>DOOM -FILE ALDM1.WAD</TT> </P>
+
+<P>or, </P>
+
+<P><TT>DOOM2 -FILE ALDM1.WAD</TT> </P>
+</TD>
+</TR>
+
+<TR>
+<TD><B>2) Using a batch file</B> 
+<P>You can automate the above by creating a batch file (a text file with
+a .BAT extension). </P>
+
+<P>Type in the following lines into a text editor and save it into your
+doom directory with a name like &quot;LOADWAD.BAT&quot;. </P>
+
+<P>Doom 1 Code </P>
+
+<P><TT>@echo off<BR>doom -file %1.wad</TT> </P>
+
+<P>Doom 2 Code </P>
+
+<P><TT>@echo off<BR>doom2 -file %1.wad</TT> </P>
+
+<P>Now you will just need to change to your Doom directory and type, </P>
+
+<P><TT>LOADWAD &quot;WADNAME&quot;</TT> </P>
+
+<P>to run you new wads. For example using the &quot;ALDM1.WAD&quot; again
+type, </P>
+
+<P><TT>LOADWAD ALDM1</TT> </P>
+
+<P>Note your don't have to type the extension .WAD. </P>
+</TD>
+</TR>
+
+<TR>
+<TD><B>3) Front Ends</B> 
+<P>They are a few graphical front ends which make setting doom up and loading
+new wads as well as setting up multiplayer games a lot easier. These can
+be downloaded from, <A HREF="http://src.doc.ic.ac.uk/packages/idgames/utils/frontends/">http://src.doc.ic.ac.uk/packages/idgames/utils/frontends/</A>
+or the mirror sites mentioned at, <A HREF="http://src.doc.ic.ac.uk/packages/idgames/">http://src.doc.ic.ac.uk/packages/idgames/</A>
+</P>
+</TD>
+</TR>
+</TABLE></CENTER>
+
+</BODY>
+</HTML>

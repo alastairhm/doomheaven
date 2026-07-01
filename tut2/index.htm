@@ -1,0 +1,161 @@
+<html><title>3D Moving Platform</title>
+<body bgcolor="#FFFFFF">
+<table width="500" border="0">
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2"> 
+      <div align="center"><b>How to make a Simple 3d platform for Legacy<br>
+        </b><i>By Big Al of <a href="http://www.doomheaven.co.uk/">Doom Heaven</a></i></div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <div align="center"><img src="platform.jpg" width="400" height="300"></div>
+    </td>
+  </tr>
+  <tr> 
+    <td colspan="2"> 
+      <div align="center"><img src="platform.gif"></div>
+    </td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td colspan="2"> 
+      <p><i>Look at the example wad called <a href="platform.wad">platform.wad</a>.<br>
+        </i></p>
+    </td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>1</b></td>
+    <td width="535">First create a sector the same size and shape you want the 
+      3d platform to be (<b>sector 1</b> above), make its floor &amp; ceiling 
+      heights the same as the surrounding sector.<br>
+      I assume you already know how to do this.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>2</b></td>
+    <td width="535">Make a small three sided control sector somewhere near (<b>sectors</b> 
+      <b>3</b>).</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>3</b></td>
+    <td width="535"> Make the floor/ceiling textures in <b>sector 3</b> to be 
+      what you want for your platform.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>4</b></td>
+    <td width="535"> Make the floor/ceiling heights in <b>sector 3</b> to be where 
+      you want the platform to be at its lowest point. In this case floor = 16 
+      and ceiling = 32, gives a 16 unit thick platform floating 16 units off the 
+      ground in the main sector.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>5</b></td>
+    <td width="535" valign="top"> Adjust <b>sector 3</b> light levels so it fits 
+      in with the ones in the main sector.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>6</b></td>
+    <td width="535"> Tag <b>sector 1</b> with the next free tag number, in this 
+      case 1.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>7</b></td>
+    <td width="535" valign="top"> Also put this tag number on your control linedefs. 
+      In this case <b>lindef 2</b>.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>8</b></td>
+    <td width="535" valign="top"> Change the type of <b>linedef 2</b> to be the 
+      solid platform type number <b>281</b>.<br>
+      <i>Some editors don't let you enter a number for the linedef type both DETH 
+      and DeepSea do.</i> </td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td colspan="2" valign="top">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td valign="top"><b>9</b></td>
+    <td valign="top">Change the texture on <b>lindef 2</b> to be the one you want 
+      to appear on the sides of your platform.</td>
+  </tr>
+  <tr bgcolor="#CCCCCC"> 
+    <td valign="top" colspan="2">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td valign="top"><b>10</b></td>
+    <td valign="top">That is all there is too it.<br>
+      <i> By just changing the linedef of your tagged line you can create all 
+      the other effects like 3d water (301), see through platforms (300), etc. 
+      These can be found in the BOOM linedef information available elsewhere.</i></td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top"> 
+      <!--STATS4ALL_START-->
+      <script language="javascript"><!--
+sver = 10;screensize="";colors="";navlan="";plug="";
+ref = escape(document.referrer)+"";
+sUrl = escape(document.URL)+"";
+if((ref=="") || (ref=="undefined")){ref="bookmark";};
+nav=navigator.appName;
+if(nav.substring(0,9)=="Microsoft"){nav="MSIE";};
+version=Math.round(parseFloat(navigator.appVersion)*100);
+if((nav=="MSIE") && (parseInt(version)==2)){version=301;};java="";
+if(navigator.appName=="Netscape"){ if(version>400) navlan=navigator.language;
+if(version>300)for(var i=0;i<navigator.plugins.length;i++)plug +=navigator.plugins[i].name+":"};
+//--></script>
+      <script language="javascript1.1"><!--
+sver=11;java=(navigator.javaEnabled()==true)?"y":"n";
+//--></script>
+      <script language="javascript1.2"><!--
+sver=12;screensize=screen.width+"*"+screen.height;
+colors=(nav=="MSIE")?screen.colorDepth:screen.pixelDepth;
+if(colors=="undefined"){colors="";};
+//--></script>
+      <script language="javascript1.3"><!--
+sver=13;
+//--></script>
+      <script language="javascript"><!--
+arguments="&nav="+nav+"&version="+version+"&screensize="+screensize+"&colors="+colors+"&sver="+sver;
+arguments+="&java="+java+"&rf="+ref+"&navlan="+navlan+"&plug="+escape(plug)+"&sUrl="+sUrl;
+document.write ("<A HREF='http://www.stats4all.com/asp/login.asp?sSiteName=doomheaven' target=_blank><IMG BORDER=0 SRC='http://www.hit.stats4all.com/asp/hit.asp?sSiteName=doomheaven" + arguments + "&sExtra=None'></A>")
+//--></script>
+      <script language="javascript1.2"><!--
+document.write("<");document.write("!--");
+//--></script>
+      <noscript> <a href='http://www.stats4all.com/asp/login.asp?sSiteName=doomheaven' target=_blank> 
+      <img border=0 src='http://www.hit.stats4all.com/asp/hit.asp?sSiteName=doomheaven'></a> 
+      </noscript> 
+      <script language="javascript1.2"><!--
+document.write("--");document.write(">");
+//--></script>
+      <!--STATS4ALL_END-->
+    </td>
+  </tr>
+</table>
+</html>

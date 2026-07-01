@@ -1,0 +1,153 @@
+<html><title>3D Moving Platform</title>
+<body bgcolor="#FFFFFF">
+<table width="500" border="0">
+  <tr> 
+    <td colspan="2" bgcolor="#CCCCCC"> 
+      <div align="center"><b>How to make a Simple 3d lift platform for Legacy<br>
+        </b><i>By Big Al of <a href="http://www.doomheaven.co.uk/">Doom Heaven</a></i></div>
+    </td>
+  </tr>
+  <tr> 
+    <td colspan="2"> 
+      <div align="center"><img src="platform.gif" width="609" height="428"></div>
+    </td>
+  </tr>
+  <tr> 
+    <td colspan="2" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td colspan="2"> 
+      <p><i>Look at the example wad called <a href="platform.wad">platform.wad</a>.<br>
+        The two switches will raise and lower the floating platform.<br>
+        These could also be walk over triggers if required.</i></p>
+    </td>
+  </tr>
+  <tr> 
+    <td colspan="2" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>1</b></td>
+    <td width="535">First create your <a href="../tut2/index.htm" target="_self">3d 
+      platform</a> you would normally for Legacy, (<b>sector 4</b> above).<br>
+      I assume you already know how to do this.</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>2</b></td>
+    <td width="535">Split your control sector into 3 sections (<b>sectors</b> 
+      <b>1</b>, <b>2</b> and <b>3</b>).</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>3</b></td>
+    <td width="535"> Make the floor/ceiling heights in <b>sector 2</b> to be where 
+      you want the platform to be at its highest point. In this case floor = 128 
+      and ceiling = 136.</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>4</b></td>
+    <td width="535"> Make the floor/ceiling heights in <b>sector 3</b> to be where 
+      you want the platform to be at its lowest point. In this case floor = 32 
+      and ceiling = 40</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>5</b></td>
+    <td width="535"> Make the floor/ceiling heights in the <b>sector 1</b> (sector 
+      that controls the floating platform) to be either the same as in <b>sector 
+      2</b> or the same as in <b>sector 3</b>. Depending if you want the lift 
+      to start at the top or bottom. In this case I am starting it at the top 
+      so floor = 128 and ceiling = 136.</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>6</b></td>
+    <td width="535"> Tag <b>sector 1</b> with the next free tag number, in this 
+      case 2.</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>7</b></td>
+    <td width="535"> Also put this tag number on your trigger linedefs. In this 
+      case <b>lindefs 5</b> and <b>6</b>.</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td width="15" valign="top"><b>8</b></td>
+    <td width="535"> Change the linedef's special flags to be of the &quot;elevator 
+      types&quot;. In this case I have made <b>linedef 5</b> type <b>234</b> (switch 
+      repeat elevator Down next highest level) and <b>linedef 6</b> type <b>230</b> 
+      (switch repeat elevator up to next highest level).</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top" bgcolor="#CCCCCC">&nbsp;</td>
+  </tr>
+  <tr> 
+    <td colspan="2" valign="top"> 
+      <p>That is all there is too it.<br>
+        Pressing switch on <b>linedef 5, </b>lowers <b>sector 1</b> (platform 
+        control sector) to the heights of <b>sector 3</b>.<br>
+        Pressing switch on <b>linedef 6, </b>raises <b>sector 1</b> (platform 
+        control sector) to the heights of <b>sector 2</b>. </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <!--STATS4ALL_START-->
+      <script language="javascript"><!--
+sver = 10;screensize="";colors="";navlan="";plug="";
+ref = escape(document.referrer)+"";
+sUrl = escape(document.URL)+"";
+if((ref=="") || (ref=="undefined")){ref="bookmark";};
+nav=navigator.appName;
+if(nav.substring(0,9)=="Microsoft"){nav="MSIE";};
+version=Math.round(parseFloat(navigator.appVersion)*100);
+if((nav=="MSIE") && (parseInt(version)==2)){version=301;};java="";
+if(navigator.appName=="Netscape"){ if(version>400) navlan=navigator.language;
+if(version>300)for(var i=0;i<navigator.plugins.length;i++)plug +=navigator.plugins[i].name+":"};
+//--></script>
+      <script language="javascript1.1"><!--
+sver=11;java=(navigator.javaEnabled()==true)?"y":"n";
+//--></script>
+      <script language="javascript1.2"><!--
+sver=12;screensize=screen.width+"*"+screen.height;
+colors=(nav=="MSIE")?screen.colorDepth:screen.pixelDepth;
+if(colors=="undefined"){colors="";};
+//--></script>
+      <script language="javascript1.3"><!--
+sver=13;
+//--></script>
+      <script language="javascript"><!--
+arguments="&nav="+nav+"&version="+version+"&screensize="+screensize+"&colors="+colors+"&sver="+sver;
+arguments+="&java="+java+"&rf="+ref+"&navlan="+navlan+"&plug="+escape(plug)+"&sUrl="+sUrl;
+document.write ("<A HREF='http://www.stats4all.com/asp/login.asp?sSiteName=doomheaven' target=_blank><IMG BORDER=0 SRC='http://www.hit.stats4all.com/asp/hit.asp?sSiteName=doomheaven" + arguments + "&sExtra=None'></A>")
+//--></script>
+      <script language="javascript1.2"><!--
+document.write("<");document.write("!--");
+//--></script>
+      <noscript> <a href='http://www.stats4all.com/asp/login.asp?sSiteName=doomheaven' target=_blank> 
+      <img border=0 src='http://www.hit.stats4all.com/asp/hit.asp?sSiteName=doomheaven'></a> 
+      </noscript> 
+      <script language="javascript1.2"><!--
+document.write("--");document.write(">");
+//--></script>
+      <!--STATS4ALL_END-->
+    </td>
+  </tr>
+</table>
+</html>
